@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MPHC Case Status Scraper</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span class="logo">&#9878;</span>
+      <div>
+        <h1>MPHC Case Status Scraper</h1>
+        <p>High Court of Madhya Pradesh &middot; mphc.gov.in/case-status</p>
+      </div>
+    </div>
+    <div class="source-badge" id="sourceBadge">Initializing&hellip;</div>
+  </header>
+
+  <main>
+    <section class="card search-card">
+      <h2>Case Search</h2>
+      <div class="row">
+        <div class="field">
+          <label for="caseType">Case Type</label>
+          <select id="caseType"></select>
+        </div>
+        <div class="field">
+          <label for="caseNo">Case Number</label>
+          <input id="caseNo" type="text" inputmode="numeric" placeholder="e.g. 1234" autocomplete="off" />
+        </div>
+        <div class="field">
+          <label for="year">Year</label>
+          <input id="year" type="text" inputmode="numeric" placeholder="e.g. 2026" value="2026" autocomplete="off" />
+        </div>
+        <div class="field captcha-field">
+          <label for="captcha">Captcha
+            <button type="button" class="link-btn" id="captchaRefresh" title="Refresh captcha">&#10227;</button>
+          </label>
+          <div class="captcha-box">
+            <img id="captchaImg" alt="Captcha" title="Captcha" />
+            <input id="captcha" type="text" maxlength="6" placeholder="Enter captcha" autocomplete="off" />
+          </div>
+        </div>
+        <div class="field">
+          <label>&nbsp;</label>
+          <button id="searchBtn" class="btn primary" type="button">Search Case</button>
+        </div>
+      </div>
+
+      <details class="advanced">
+        <summary>Advanced: data source</summary>
+        <div class="row">
+          <div class="field grow">
+            <label for="baseUrl">Base URL</label>
+            <select id="baseUrl">
+              <option value="https://mphc.gov.in">https://mphc.gov.in (official)</option>
+              <option value="https://portal.mphc.gov.in">https://portal.mphc.gov.in (alternate)</option>
+              <option value="https://hcservices.ecourts.gov.in">eCourts HC Services (fallback)</option>
+              <option value="custom">Custom&hellip;</option>
+            </select>
+            <input id="customBase" type="text" style="display:none" placeholder="https://..." />
+          </div>
+          <div class="field">
+            <label>&nbsp;</label>
+            <button id="reconnectBtn" class="btn" type="button">Reconnect</button>
+          </div>
+        </div>
+      </details>
+
+      <div id="statusMsg" class="status" role="status"></div>
+    </section>
+
+    <section class="card" id="resultsCard" hidden>
+      <h2>Matching Cases</h2>
+      <div id="results"></div>
+    </section>
+
+    <section class="card detail-card" id="detailCard" hidden>
+      <div class="detail-toolbar">
+        <div>
+          <h2>Case Details</h2>
+          <p class="muted" id="detailMeta"></p>
+        </div>
+        <div class="toolbar-actions">
+          <button id="downloadAllBtn" class="btn primary big" type="button">&#8681; Download All (ZIP)</button>
+        </div>
+      </div>
+
+      <div id="headerInfo" class="header-info"></div>
+
+      <div class="tabs" id="tabs" role="tablist"></div>
+      <div class="tab-panels" id="tabPanels"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Data source: High Court of Madhya Pradesh. For informational purposes only.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

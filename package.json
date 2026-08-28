@@ -1,0 +1,19 @@
+{
+  "name": "mphc-case-scraper",
+  "version": "1.0.0",
+  "description": "Web scraping tool for Madhya Pradesh High Court case status (mphc.gov.in/case-status)",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "cheerio": "^1.0.0",
+    "express": "^4.21.2"
+  }
+}

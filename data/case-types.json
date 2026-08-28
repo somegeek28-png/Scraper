@@ -1,0 +1,418 @@
+[
+  {
+    "code": "63",
+    "label": "AA - ARBITRATION APPEAL"
+  },
+  {
+    "code": "100",
+    "label": "AB - ADVISORY BOARD"
+  },
+  {
+    "code": "64",
+    "label": "AC - ARBITRATION CASE"
+  },
+  {
+    "code": "65",
+    "label": "AR - ARBITRATION REVISION"
+  },
+  {
+    "code": "61",
+    "label": "ARBA - ARBITRATION APPEAL"
+  },
+  {
+    "code": "60",
+    "label": "ARBC - ARBITRATION CASES"
+  },
+  {
+    "code": "101",
+    "label": "CA(R) - CIVIL APPLICATION"
+  },
+  {
+    "code": "102",
+    "label": "CDR - CIRIMINAL DEATH REFRENCE"
+  },
+  {
+    "code": "74",
+    "label": "CEA - CENTRAL EXCISE APPEAL"
+  },
+  {
+    "code": "27",
+    "label": "CER - CENTRAL EXCISE REF."
+  },
+  {
+    "code": "30",
+    "label": "CESR - CENTRAL EXCISE SALES"
+  },
+  {
+    "code": "83",
+    "label": "CFA - CFA"
+  },
+  {
+    "code": "103",
+    "label": "CFA(MBI) - CIVIL FIRST APPEAL(MBI)"
+  },
+  {
+    "code": "104",
+    "label": "CMA - CIVIL MISCELLANEOUS APPLICATION"
+  },
+  {
+    "code": "105",
+    "label": "CMA(R) - CIVIL MISCELLANEOUS APPEAL"
+  },
+  {
+    "code": "106",
+    "label": "CMAP(R) - CIVIL MISCELLANEOUS APPLICATION"
+  },
+  {
+    "code": "107",
+    "label": "CMAPL - CIVIL MISCELLANEOUS APPEAL"
+  },
+  {
+    "code": "108",
+    "label": "CMC - CIVIL MISCELLANEOUS CASE"
+  },
+  {
+    "code": "109",
+    "label": "CMEC - CIVIL MISCELLANEOUS EXECUTION CASE"
+  },
+  {
+    "code": "110",
+    "label": "CMJ - CIVIL MISCELLANEOUS JURISDICTION"
+  },
+  {
+    "code": "111",
+    "label": "CMP - CIVIL MISCELLANEOUS PETITION"
+  },
+  {
+    "code": "112",
+    "label": "CMSA - CIVIL MISCELLANEOUS SECOND APPEAL"
+  },
+  {
+    "code": "113",
+    "label": "CMWP - CIVIL MISCELLANEOUS WRIT PETITION"
+  },
+  {
+    "code": "69",
+    "label": "COMA - COMPANY APPEAL"
+  },
+  {
+    "code": "21",
+    "label": "COMP - COMPANY PETITION"
+  },
+  {
+    "code": "31",
+    "label": "COMPA - COMPANY APPEALS"
+  },
+  {
+    "code": "66",
+    "label": "CONA - CONTEMPT APPEAL"
+  },
+  {
+    "code": "67",
+    "label": "CONC - CONTEMPT PETITION CIVIL"
+  },
+  {
+    "code": "73",
+    "label": "CONCR - CONTEMPT PETITION CRIMINAL"
+  },
+  {
+    "code": "15",
+    "label": "CONT - CONTEMPT. PETITION"
+  },
+  {
+    "code": "54",
+    "label": "CONTR - CRIMINAL CONTEMPT"
+  },
+  {
+    "code": "114",
+    "label": "COS - CIVIL ORIGINAL SUIT"
+  },
+  {
+    "code": "140",
+    "label": "CP(CRI) - CONTEMPT PETITION (CRIMINAL)"
+  },
+  {
+    "code": "19",
+    "label": "CR - CIVIL REVISION"
+  },
+  {
+    "code": "51",
+    "label": "CRA - CRIMINAL APPEAL"
+  },
+  {
+    "code": "115",
+    "label": "CRCC - CRIMINAL CONFORMATION CASE"
+  },
+  {
+    "code": "116",
+    "label": "CREF - CIVIL REFERENCE"
+  },
+  {
+    "code": "141",
+    "label": "CREGA - CIVIL REGULAR APPEAL"
+  },
+  {
+    "code": "117",
+    "label": "CREV - CIVIL REVIEW"
+  },
+  {
+    "code": "118",
+    "label": "CRMA - CRIMINAL MISCELLANEOUS APPLICATION"
+  },
+  {
+    "code": "142",
+    "label": "CRMC - CRIMINAL MISCELLANEOUS CASE"
+  },
+  {
+    "code": "119",
+    "label": "CRP - CIVIL REVISION PETITION"
+  },
+  {
+    "code": "53",
+    "label": "CRR - CRIMINAL REVISION"
+  },
+  {
+    "code": "55",
+    "label": "CRRE - CRIMINAL REFERENCE"
+  },
+  {
+    "code": "71",
+    "label": "CRRF - CRIMINAL REFERENCE"
+  },
+  {
+    "code": "72",
+    "label": "CRRFC - CRIMINAL REFERENCE CAPITAL"
+  },
+  {
+    "code": "120",
+    "label": "CRSA - CRIMINAL SPECIAL APPEAL"
+  },
+  {
+    "code": "34",
+    "label": "CS - CIVIL SUIT"
+  },
+  {
+    "code": "82",
+    "label": "CSA - CSA"
+  },
+  {
+    "code": "121",
+    "label": "CSA(MBI) - CIVIL SECOND APPEAL(MBI)"
+  },
+  {
+    "code": "122",
+    "label": "CSAP - CIVIL SPECIAL APPEAL"
+  },
+  {
+    "code": "123",
+    "label": "DR - DEATH REFERENCE"
+  },
+  {
+    "code": "125",
+    "label": "EC - EXECUTION CASE"
+  },
+  {
+    "code": "126",
+    "label": "EMC - EXECUTION MISCELLANEOUS CASE"
+  },
+  {
+    "code": "127",
+    "label": "EOC - EXECUTION OBJECTION CASE"
+  },
+  {
+    "code": "20",
+    "label": "EP - ELECTION PETITION"
+  },
+  {
+    "code": "13",
+    "label": "FA - FIRST APPEAL"
+  },
+  {
+    "code": "75",
+    "label": "FEMA - FORIEGN EXCHANGE MANAGEMENT APPEAL"
+  },
+  {
+    "code": "26",
+    "label": "ITA - INCOME TAX APPEAL"
+  },
+  {
+    "code": "22",
+    "label": "ITR - INCOME-TAX REFERENCE"
+  },
+  {
+    "code": "17",
+    "label": "LPA - LETTER PATENT APPEAL"
+  },
+  {
+    "code": "128",
+    "label": "LPAA - LETTER PATENT APPEAL"
+  },
+  {
+    "code": "12",
+    "label": "MA - MISC. APPEAL"
+  },
+  {
+    "code": "129",
+    "label": "MA(cri) - MA(CRI)"
+  },
+  {
+    "code": "35",
+    "label": "MACE - MISC. APPEAL (C. EXCISE)"
+  },
+  {
+    "code": "59",
+    "label": "MACOM - MISC.APPEAL(COMPANY)"
+  },
+  {
+    "code": "62",
+    "label": "MACTR - COMMERCIAL TAX REF."
+  },
+  {
+    "code": "28",
+    "label": "MAIT - MISC. APPEAL (I.T.)"
+  },
+  {
+    "code": "130",
+    "label": "MAPL - MISCELLANEOUS APPLICATION"
+  },
+  {
+    "code": "58",
+    "label": "MAVAT - MISC. APPEAL(VAT)"
+  },
+  {
+    "code": "18",
+    "label": "MCC - MISC. CIVIL CASE"
+  },
+  {
+    "code": "70",
+    "label": "MCOMA - MISC. COMPANY APPEAL"
+  },
+  {
+    "code": "24",
+    "label": "MCP - MISC. CIVIL PETITION"
+  },
+  {
+    "code": "52",
+    "label": "MCRC - MISC. CRIMINAL CASE"
+  },
+  {
+    "code": "56",
+    "label": "MCRP - MISC. CRI. PETITION"
+  },
+  {
+    "code": "131",
+    "label": "MEC - MISCELLANEOUS EXECUTION CASE"
+  },
+  {
+    "code": "132",
+    "label": "MFA - MISCALLENEOUS FIRST APPREAL"
+  },
+  {
+    "code": "16",
+    "label": "MP - MISC. PETITION"
+  },
+  {
+    "code": "90",
+    "label": "MSA - MISCELLANEOUS SECOND APPEAL"
+  },
+  {
+    "code": "133",
+    "label": "MSAL - MISCALLENEOUS SECOND APPREAL"
+  },
+  {
+    "code": "25",
+    "label": "MWP - MISC. WRIT PETITION"
+  },
+  {
+    "code": "80",
+    "label": "OA - ORIGINAL APPLICATION"
+  },
+  {
+    "code": "135",
+    "label": "OC - OBJECTION CASE"
+  },
+  {
+    "code": "79",
+    "label": "OTA - OTHER TAX APPEALS"
+  },
+  {
+    "code": "136",
+    "label": "RC - REVIEW CASE"
+  },
+  {
+    "code": "68",
+    "label": "RP - REVIEW PETITION"
+  },
+  {
+    "code": "14",
+    "label": "SA - SECOND APPEAL"
+  },
+  {
+    "code": "85",
+    "label": "SATMA - SATMA"
+  },
+  {
+    "code": "86",
+    "label": "SATMCC - SATMCC"
+  },
+  {
+    "code": "88",
+    "label": "SATOA - SATOA"
+  },
+  {
+    "code": "84",
+    "label": "SATOT - SATOT"
+  },
+  {
+    "code": "89",
+    "label": "SATTA - SATTA"
+  },
+  {
+    "code": "137",
+    "label": "SCA - SPECIAL CRIMINAL APPEAL"
+  },
+  {
+    "code": "138",
+    "label": "SCR - SMALL CAUSE REVISION"
+  },
+  {
+    "code": "139",
+    "label": "SCR(MBI) - SMALL CAUSE REVISION(MBI)"
+  },
+  {
+    "code": "29",
+    "label": "STR - SALES TAX REFERENCE"
+  },
+  {
+    "code": "81",
+    "label": "TA - TRANSFER APPLICATION"
+  },
+  {
+    "code": "76",
+    "label": "TR - TAX REFERENCE"
+  },
+  {
+    "code": "77",
+    "label": "VATA - VALUE ADDED TAX APPEAL"
+  },
+  {
+    "code": "57",
+    "label": "WA - WRIT APPEAL"
+  },
+  {
+    "code": "11",
+    "label": "WP - WRIT PETITION"
+  },
+  {
+    "code": "32",
+    "label": "WPS - WRIT PET. (SERVICE)"
+  },
+  {
+    "code": "78",
+    "label": "WTA - WEALTH TAX APPEAL"
+  },
+  {
+    "code": "23",
+    "label": "WTR - WEALTH-TAX REFERENCE"
+  }
+]
